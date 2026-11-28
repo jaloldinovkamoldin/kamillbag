@@ -1,0 +1,132 @@
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+@media (max-width: 1024px) {
+    .hero-carousel {
+        height: 500px;
+    }
+    
+    .carousel-content h1 {
+        font-size: 38px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-img {
+        height: 350px;
+    }
+
+    .promo-banner-box {
+        flex-direction: column;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .promo-image {
+        width: 100%;
+        max-height: 250px;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background-color: var(--bg-primary);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        transition: 0.4s ease;
+        border-top: 1px solid var(--border-color);
+        z-index: 999;
+    }
+
+    .navbar.active {
+        left: 0;
+    }
+
+    .navbar a {
+        font-size: 18px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero-carousel {
+        height: 400px;
+    }
+
+    .carousel-content {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .carousel-content h1 {
+        font-size: 28px;
+    }
+
+    .carousel-content p {
+        font-size: 14px;
+    }
+
+    .filter-sort-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-group, .sort-group {
+        flex-direction: column;
+    }
+
+    .product-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-details-img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-banner {
+        font-size: 11px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .icon-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .auth-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+}

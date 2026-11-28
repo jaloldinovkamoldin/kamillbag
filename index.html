@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="uz" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAG WORLD | Xalqaro Hashamatli Sumkalar Do'koni</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS fayllari -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <!-- Yuqori Banner -->
+    <div class="top-banner">
+        <p>✨ 25 ta davlatdan eksklyuziv sumkalar | $100 dan oshgan xaridlarga BEPUL yetkazib berish! ✨</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">BAG <span>WORLD</span></a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="active">Asosiy</a>
+                <a href="#shop">Do'kon</a>
+                <a href="#categories">Kategoriyalar</a>
+                <a href="#countries">Davlatlar</a>
+                <a href="#about">Biz Haqimizda</a>
+                <a href="#contact">Aloqa</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn search-toggle-btn" id="searchToggleBtn" title="Qidiruv">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn wishlist-btn" id="wishlistBtn" title="Sevimlilar">
+                    <i class="fa-solid fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" title="Savatcha">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+                <button class="auth-btn" id="authBtn">Kirish</button>
+                <button class="icon-btn theme-toggle" id="themeToggle" title="Rejimni o'zgartirish">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Qidiruv paneli (Yashirin/Ochiladigan) -->
+        <div class="search-bar-container" id="searchBarContainer">
+            <div class="container">
+                <input type="text" id="searchInput" placeholder="Sumka nomi, brend yoki davlat bo'yicha qidiring...">
+                <button id="closeSearch"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero-carousel" id="home">
+        <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1920&q=80')">
+            <div class="carousel-content">
+                <span class="sub-title">Yangi Kolleksiya 2026</span>
+                <h1>Italiya Charm San'ati</h1>
+                <p>Milan va Florentsiyaning eng sara hunarmandlari tomonidan yaratilgan hashamatli sumkalar.</p>
+                <a href="#shop" class="btn-gold">Xarid Qilish <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1920&q=80')">
+            <div class="carousel-content">
+                <span class="sub-title">Parij Nafisligi</span>
+                <h1>Fransuz Dizayni</h1>
+                <p>Klassik va zamonaviy uslub uyg'unlashgan noyob shaxsiy aksessuarlar.</p>
+                <a href="#shop" class="btn-gold">Kashf Etish <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=1920&q=80')">
+            <div class="carousel-content">
+                <span class="sub-title">Global Trendlar</span>
+                <h1>25 Ta Davlatdan Tanlangan</h1>
+                <p>AQSh, Buyuk Britaniya, Turkiya, O'zbekiston va boshqa ko'plab mamlakatlar mahsulotlari.</p>
+                <a href="#shop" class="btn-gold">Hozir Ko'rish <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <button class="carousel-btn prev-btn" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- KATEGORIYALAR -->
+    <section class="section categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ommabop Kategoriyalar</h2>
+                <p>O'zingizga mos bo'lgan uslubni tanlang</p>
+            </div>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- MAHSULOTLAR BO'LIMI (SHOP) -->
+    <section class="section shop-section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2>Xalqaro Sumkalar Kolleksiyasi</h2>
+                <p>200 dan ortiq premium va original sumkalar</p>
+            </div>
+
+            <!-- Filtr va Saralash Paneli -->
+            <div class="filter-sort-bar">
+                <div class="filter-group">
+                    <select id="countryFilter">
+                        <option value="all">Barcha Davlatlar (25+)</option>
+                        <!-- 25 ta davlat JS da qo'shiladi -->
+                    </select>
+                    <select id="categoryFilter">
+                        <option value="all">Barcha Kategoriyalar</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all">Narx Bo'yicha</option>
+                        <option value="0-100">$0 - $100</option>
+                        <option value="100-300">$100 - $300</option>
+                        <option value="300-600">$300 - $600</option>
+                        <option value="600-5000">$600+</option>
+                    </select>
+                </div>
+                <div class="sort-group">
+                    <select id="sortSelect">
+                        <option value="default">Saralash: Odatiy</option>
+                        <option value="low-high">Narx: Arzondan Qimmatga</option>
+                        <option value="high-low">Narx: Qimmatdan Arzonga</option>
+                        <option value="rating">Eng Yuqori Reyting</option>
+                        <option value="newest">Eng Yangilari</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Mahsulotlar Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- 200+ mahsulotlar JS orqali render qilinadi -->
+            </div>
+
+            <!-- Yuklash tugmasi / Pagination -->
+            <div class="load-more-container">
+                <button id="loadMoreBtn" class="btn-outline">Ko'proq Ko'rsatish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DAVLATLAR BO'LIMI -->
+    <section class="section countries-section" id="countries">
+        <div class="container">
+            <div class="section-header">
+                <h2>Davlatlar Bo'yicha Xarid Qiling</h2>
+                <p>Dunyoning 25 ta yetakchi davlatidan eksklyuziv brendlar</p>
+            </div>
+            <div class="countries-slider" id="countriesSlider">
+                <!-- 25 ta davlat kartochkalari -->
+            </div>
+        </div>
+    </section>
+
+    <!-- MAXSUS TAKLIFLAR -->
+    <section class="section promo-section">
+        <div class="container promo-banner-box">
+            <div class="promo-text">
+                <span class="badge-tag">Maxsusaksiya</span>
+                <h2>Mavsumiy Chegirmalar 40% Gacha</h2>
+                <p>Italiya va Fransiya charm mahsulotlariga cheklangan muddatli chegirma.</p>
+                <a href="#shop" class="btn-gold">Chegirmalarni Ko'rish</a>
+            </div>
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Luxury Handbag Promo">
+            </div>
+        </div>
+    </section>
+
+    <!-- BIZ HAQIMIZDA -->
+    <section class="section about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="About Bag World">
+            </div>
+            <div class="about-content">
+                <h2>BAG WORLD Haqida</h2>
+                <p>Biz dunyoning eng nufuzli moda uylaridan eng sara sumkalarni sizga taqdim etamiz. 25 ta davlat bilan to'g'ridan-to'g'ri hamkorlik qilib, har bir mijozga yuqori sifat va beqiyos nafosat bag'ishlaymiz.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-globe"></i>
+                        <div>
+                            <h4>100% Original Mahsulotlar</h4>
+                            <p>Barcha tovarlar sertifikatlangan va to'g'ridan-to'g'ri zavodlardan keltiriladi.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <div>
+                            <h4>Xalqaro Yetkazib Berish</h4>
+                            <p>Tezkor va xavfsiz kurerlik xizmati orqali eshigingizgacha.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALOQA -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Biz bilan bog'laning</h2>
+                <p>Savollaringiz bormi? Mutaxassislarimiz yordam berishga tayyor.</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Elektron pochtangiz" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Xabaringiz..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-gold">Xabarni yuborish</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item"><i class="fa-solid fa-location-dot"></i> <span>Milan, Italiya & Toshkent, O'zbekiston</span></div>
+                    <div class="info-item"><i class="fa-solid fa-phone"></i> <span>+998 71 200 00 00</span></div>
+                    <div class="info-item"><i class="fa-solid fa-envelope"></i> <span>support@bagworld.com</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+        <div class="container newsletter-box">
+            <h3>Yangiliklardan xabardor bo'ling</h3>
+            <p>Email manzilingizni qoldiring va ilk xaridingiz uchun 15% chegirma oling!</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Email manzilingizni kiriting..." required>
+                <button type="submit" class="btn-gold">Obuna bo'lish</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">BAG <span>WORLD</span></a>
+                <p>Dunyo bo'ylab eng sara hashamatli sumkalar internet-do'koni.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="#home">Asosiy</a></li>
+                    <li><a href="#shop">Do'kon</a></li>
+                    <li><a href="#categories">Kategoriyalar</a></li>
+                    <li><a href="#countries">Davlatlar</a></li>
+                    <li><a href="#about">Biz Haqimizda</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#shop">Ayollar Sumkalari</a></li>
+                    <li><a href="#shop">Erkaklar Sumkalari</a></li>
+                    <li><a href="#shop">Hashamatli Sumkalar</a></li>
+                    <li><a href="#shop">Ryukzaklar</a></li>
+                    <li><a href="#shop">Sayohat Sumkalari</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Mijozlarga Xizmat</h4>
+                <ul>
+                    <li><a href="#">Yetkazib Berish Shartlari</a></li>
+                    <li><a href="#">To'lov Usullari</a></li>
+                    <li><a href="#">Mahsulotni Qaytarish</a></li>
+                    <li><a href="#">Maxfiylik Siyosati</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BAG WORLD. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- TEPAGA QAYTISH TUGMASI -->
+    <button class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- SAVATCHA MODALI -->
+    <div class="modal cart-modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sizning Savatchangiz</h3>
+                <button class="close-modal" id="closeCartModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" id="cartModalBody">
+                <!-- Savatcha mahsulotlari -->
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <span>Jami:</span>
+                    <span id="cartTotalPrice">$0.00</span>
+                </div>
+                <button class="btn-gold checkout-btn" id="checkoutBtn">Buyurtma Berish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEVIMLILAR MODALI -->
+    <div class="modal wishlist-modal" id="wishlistModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sevimlilar Ro'yxati</h3>
+                <button class="close-modal" id="closeWishlistModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" id="wishlistModalBody">
+                <!-- Sevimli mahsulotlar -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MAHSULOT TAFSILOTLARI MODALI -->
+    <div class="modal product-modal" id="productModal">
+        <div class="modal-content product-modal-content">
+            <button class="close-modal" id="closeProductModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="product-details-grid" id="productDetailsBody">
+                <!-- Dinamik tafsilotlar -->
+            </div>
+        </div>
+    </div>
+
+    <!-- KIRISH / RO'YXATDAN O'TISH MODALI -->
+    <div class="modal auth-modal" id="authModal">
+        <div class="modal-content auth-modal-content">
+            <button class="close-modal" id="closeAuthModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="auth-tabs">
+                <button class="tab-btn active" id="loginTabBtn">Kirish</button>
+                <button class="tab-btn" id="registerTabBtn">Ro'yxatdan o'tish</button>
+            </div>
+            
+            <!-- Login Formasi -->
+            <form class="auth-form active" id="loginForm">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" required placeholder="user@example.com">
+                </div>
+                <div class="form-group password-group">
+                    <label>Parol</label>
+                    <input type="password" id="loginPassword" required placeholder="********">
+                    <i class="fa-solid fa-eye toggle-password" id="toggleLoginPass"></i>
+                </div>
+                <button type="submit" class="btn-gold">Kirish</button>
+            </form>
+
+            <!-- Register Formasi -->
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label>To'liq Ism</label>
+                    <input type="text" id="regName" required placeholder="Ism Familiya">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="regEmail" required placeholder="user@example.com">
+                </div>
+                <div class="form-group password-group">
+                    <label>Parol</label>
+                    <input type="password" id="regPassword" required placeholder="********">
+                    <i class="fa-solid fa-eye toggle-password" id="toggleRegPass"></i>
+                </div>
+                <div class="form-group password-group">
+                    <label>Parolni Tasdiqlang</label>
+                    <input type="password" id="regConfirmPassword" required placeholder="********">
+                </div>
+                <button type="submit" class="btn-gold">Ro'yxatdan O'tish</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript fayli -->
+    <script src="script.js"></script>
+</body>
+</html>
